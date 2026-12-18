@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.gv5technologies.qhelper"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
